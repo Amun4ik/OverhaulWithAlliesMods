@@ -6,48 +6,94 @@
 <Achievement id="TRaynor03_3"/>
 <Actor id="SYSTEM_ActorConfig"/>
 <Actor id="LightOmniOrangeLarge"/>
-<Actor id="PathingBlocker45DegreesDoodad"/>
+<Actor id="CharCliffStructureLarge" Variations="1,4"/>
+<Actor id="CompoundSewers_Ladder" Variations="2"/>
+<Actor id="DefendersCity_Buildings_IndustrialDestroyed" Variations="1,3"/>
+<Actor id="Elsecaro_Downtown_Building_Destroyed" Variations="3"/>
+<Actor id="ExplodingCliffBuilding"/>
+<Actor id="Fog_Aiur"/>
+<Actor id="IceWorldAmbientCrystals" Variations="2"/>
+<Actor id="JarbanMinor_Floodlight" Variations="0"/>
+<Actor id="JarbanMinor_MiningSupplies" Variations="0,1,2,4,8,9"/>
+<Actor id="JarbanMinor_Platform_Ramp" Variations="1"/>
+<Actor id="JarbanMinor_Sandbags" Variations="0,1,2"/>
+<Actor id="JarbanMinor_Small_Rock_Group" Variations="1,3"/>
+<Actor id="Korhal_AirportTower_Destroyed" Variations="1"/>
+<Actor id="Korhal_Mart_Destroyed" Variations="2"/>
+<Actor id="Korhal_SpacePort_LuggageTruck_Destroyed" Variations="0,2,3,4"/>
+<Actor id="Korhal_SpacePort_Plane_Destroyed" Variations="2,3,5,6"/>
+<Actor id="Korhal_Spaceport_Markings" Variations="2,4,5,6"/>
+<Actor id="PortCity_CargoDestroyed" Variations="1,2,3,4,5"/>
+<Actor id="PortCity_IndustrialCraneDestroyed" Variations="0,1,2,3"/>
+<Actor id="PortCity_Rubble" Variations="2,3"/>
+<Actor id="PortCity_StatueDestroyed" Variations="1"/>
+<Actor id="PortCity_StreetAlarms_Destroyed" Variations="0,1"/>
+<Actor id="SnowRefinery_Terran_CliffGarage" Variations="0"/>
+<Actor id="SnowRefinery_Terran_WindSock" Variations="0"/>
+<Actor id="SpacePlatform_Lantern_Blue_Blink" Variations="1"/>
+<Actor id="SpacePrisonDockEquipment" Variations="4"/>
+<Actor id="SpaceTurbineSquare"/>
+<Actor id="TerranHalfWall"/>
+<Actor id="Terran_Target_Splat"/>
 <Actor id="BarracksWrecked"/>
 <Actor id="BillboardScrollingTextBroken" Variations="1"/>
 <Actor id="BillboardTall" Variations="3"/>
 <Actor id="BraxisAlphaBarrels" Variations="0,2"/>
+<Actor id="BraxisAlphaTallSign" Variations="12"/>
 <Actor id="BunkerWrecked"/>
+<Actor id="CastanarGenerator" Variations="0"/>
+<Actor id="ChainLinkFenceDiagonal" Variations="1"/>
 <Actor id="Decal" Variations="1,3,13,17,21,23"/>
 <Actor id="Dumpster" Variations="0,1"/>
+<Actor id="FanVentCliff" Variations="1"/>
 <Actor id="Garage" Variations="0,1"/>
 <Actor id="GasStationAngled"/>
+<Actor id="KorhalBuildingWreckedSmall" Variations="4,9"/>
+<Actor id="KorhalWraithSquadronStatue"/>
 <Actor id="MarSaraBones" Variations="0,1,3,4"/>
 <Actor id="BridgeOrdinalFootprint"/>
 <Actor id="MarSaraCactus" Variations="0,1,2,3,4"/>
-<Actor id="MarSaraCliffDoodadLarge" Variations="0,2"/>
+<Actor id="MarSaraCliffDoodadLarge" Variations="0,1,2"/>
+<Actor id="MarSaraCliffDoodadLargeLow" Variations="0"/>
 <Actor id="MarSaraCrack" Variations="0,1,2,3,4,5"/>
 <Actor id="MarSaraGroundProps" Variations="0,1,2,4"/>
 <Actor id="MarSaraMineCart"/>
 <Actor id="MarSaraSkeletonLarge" Variations="0,1"/>
 <Actor id="MarSaraSkeletonSmall" Variations="0"/>
 <Actor id="MarSaraTree" Variations="0,1,2,3,4,5"/>
-<Actor id="MarSaraTreeDead" Variations="0,1,5"/>
+<Actor id="MarSaraTreeDead" Variations="0,1,2,3,4,5"/>
+<Actor id="MarSaraTunnel"/>
 <Actor id="NewFolsomSandbags" Variations="0,2,3,4,5,6,7"/>
-<Actor id="Outhouse" Variations="0,1"/>
-<Actor id="PipesCap" Variations="3"/>
-<Actor id="PipesCorner45" Variations="0,1"/>
-<Actor id="PipesLong45" Variations="2,3"/>
-<Actor id="PipesShort45" Variations="1"/>
+<Actor id="Outhouse" Variations="0"/>
+<Actor id="PipesCorner45" Variations="1"/>
+<Actor id="PortZionCrane"/>
+<Actor id="PortZionJunkPile" Variations="0"/>
 <Actor id="RainEmitterMedium"/>
+<Actor id="RedstoneRockSpires" Variations="0,1,2,3,4"/>
 <Actor id="Rock" Variations="0,1,2,3,4,5,6,8,9,10"/>
 <Actor id="RockLarge" Variations="0,1,2,3,4,5,7,8"/>
 <Actor id="SignsConstruction" Variations="12,13"/>
 <Actor id="SignsDirectional" Variations="27"/>
-<Actor id="SignsIcons" Variations="8"/>
-<Actor id="SignsWarning" Variations="1,20"/>
+<Actor id="SignsWarning" Variations="1"/>
+<Actor id="SpacePlatformArchwayLarge" Variations="1,2,4"/>
 <Actor id="SpacePlatformBarrier" Variations="0,1"/>
+<Actor id="SpacePlatformCliffDoor" Variations="1,3"/>
+<Actor id="SpacePlatformExhaust" Variations="1"/>
+<Actor id="SpacePlatformFan" Variations="1"/>
+<Actor id="SpacePlatformFanLarge" Variations="0"/>
+<Actor id="SpacePlatformHose" Variations="4"/>
+<Actor id="SpacePlatformRadar" Variations="0,1"/>
+<Actor id="SpacePlatformTower" Variations="1"/>
+<Actor id="SpacePlatformVents" Variations="1"/>
 <Actor id="Streetlight" Variations="0"/>
-<Actor id="TRaynor02CranePart2x2" Variations="0"/>
-<Actor id="TRaynor02CranePart3x3" Variations="8"/>
+<Actor id="TerranTarmac" Variations="0,1,2,3,5,7"/>
 <Actor id="Vines" Variations="1,2"/>
 <Actor id="WaterTank" Variations="0,1,2"/>
-<Actor id="WaterTankTall" Variations="1"/>
 <Actor id="WreckedVehicles" Variations="5"/>
+<Actor id="ColonistSupplies" Variations="9"/>
+<Actor id="ColonistSupplyCrate" Variations="4"/>
+<Actor id="TerrainObjectSpacePlatformDestructibleLargeCliffDoodad"/>
+<Actor id="TRaynor01RadarDish"/>
 <Actor id="TRaynorDumpTruck"/>
 <Light id="MarSaraCampaignDay"/>
 <Light id="MarSaraCampaignNight"/>
@@ -56,7 +102,6 @@
 <Model id="ArtifactPiece1"/>
 <Sound id="NydusWorm_Unload"/>
 <Sound id="NydusWorm_Birth"/>
-<Sound id="Medivac_Load" Variations="0"/>
 <Sound id="UI_ChallengeCountdown"/>
 <Sound id="TUISecret"/>
 <Sound id="UI_TerranKlaxonAlert"/>
@@ -91,51 +136,57 @@
 <Terrain id="MarSaraEx1"/>
 <Unit id="CommandCenter"/>
 <Unit id="SupplyDepot"/>
+<Unit id="Refinery"/>
 <Unit id="Barracks"/>
 <Unit id="EngineeringBay"/>
 <Unit id="MissileTurret"/>
 <Unit id="Bunker"/>
+<Unit id="Factory"/>
+<Unit id="AutoTurret"/>
+<Unit id="SiegeTank"/>
+<Unit id="BarracksTechLab"/>
+<Unit id="BarracksReactor"/>
+<Unit id="FactoryTechLab"/>
+<Unit id="FactoryReactor"/>
 <Unit id="SCV"/>
 <Unit id="Marine"/>
+<Unit id="Hellion"/>
 <Unit id="Hatchery"/>
 <Unit id="CreepTumor"/>
-<Unit id="Extractor"/>
-<Unit id="SpawningPool"/>
-<Unit id="EvolutionChamber"/>
-<Unit id="HydraliskDen"/>
-<Unit id="Spire"/>
-<Unit id="BanelingNest"/>
-<Unit id="RoachWarren"/>
-<Unit id="SpineCrawler"/>
 <Unit id="SporeCrawler"/>
-<Unit id="GreaterSpire"/>
 <Unit id="Drone"/>
 <Unit id="Zergling"/>
-<Unit id="Overlord"/>
 <Unit id="Hydralisk"/>
 <Unit id="Mutalisk"/>
-<Unit id="Roach"/>
-<Unit id="HydraliskBurrowed"/>
-<Unit id="ZerglingBurrowed"/>
-<Unit id="UltraliskBurrowed"/>
 <Unit id="NydusCanal"/>
-<Unit id="Beacon_Terran"/>
 <Unit id="MineralField" Variations="0,1,2,3,4,5,7,8,9"/>
 <Unit id="VespeneGeyser"/>
-<Unit id="DestructibleSearchlight" Variations="2"/>
-<Unit id="DestructibleBullhornLights" Variations="0,1"/>
 <Unit id="DestructibleStreetlight" Variations="0"/>
 <Unit id="DestructibleTrafficSignal" Variations="6"/>
-<Unit id="TaurenOuthouse"/>
+<Unit id="WarPig"/>
+<Unit id="DevilDog"/>
+<Unit id="Vulture"/>
+<Unit id="DominionKillTeam"/>
+<Unit id="Raynor01"/>
+<Unit id="Stetmann"/>
+<Unit id="RaynorCommando"/>
+<Unit id="TychusChaingun"/>
 <Unit id="Hut" Variations="0,1,2,3,7"/>
 <Unit id="PalletGas"/>
 <Unit id="PalletMinerals"/>
 <Unit id="CruiserBike"/>
 <Unit id="TerranBuggy"/>
-<Unit id="DumpTruck"/>
 <Unit id="FlatbedTruck"/>
 <Unit id="Hyperion"/>
-<Unit id="Food1000"/>
+<Unit id="ColonistBiodome" Variations="1"/>
 <Unit id="Medic"/>
-<Unit id="TaurenSpaceMarine"/>
+<Unit id="HotSRaptor"/>
+<Unit id="MercMedic"/>
+<Unit id="MengskReaper"/>
+<Unit id="HERCCompound"/>
+<Unit id="RailGunTurret"/>
+<Unit id="Separatist"/>
+<Unit id="TychusCommando2"/>
+<Unit id="Armory2"/>
+<Unit id="SupplyDepot2"/>
 </Preload>

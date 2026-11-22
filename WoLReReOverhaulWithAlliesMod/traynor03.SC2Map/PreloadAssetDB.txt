@@ -2,8 +2,16 @@
 id=MarSara
 path=Assets\Textures\.dds
 asset=Creep,CreepEdgeNormal,CreepHeight,CreepNoise,CreepSpecularMask
+Actor=CommandUIHarnessAttackProtoss,CommandUIHarnessAttackTerran,CommandUIHarnessAttackZerg,CommandUIHarnessConfirmProtoss,CommandUIHarnessConfirmTerran,CommandUIHarnessConfirmZerg,CommandUIHarnessMoveProtoss,CommandUIHarnessMoveTerran,CommandUIHarnessMoveZerg,CommandUIHarnessRallyProtoss,CommandUIHarnessRallyTerran,CommandUIHarnessRallyZerg,GimbalZTurret,TerrainMgr,VultureDOMParked
 Light
 Model=##id##SkyBox
 Soundtrack=Ambience_##id##
 TerrainTex=##id##BlackenedRock,##id##Concrete,##id##DarkSand,##id##Dirt,##id##DirtCracked,##id##Panels,##id##Rocky,##id##Sand
+
+[Water]
+id=MarSara
+asset=Assets\Textures\DefaultWater.dds
+Actor=CommandUIHarnessAttackProtoss,CommandUIHarnessAttackTerran,CommandUIHarnessAttackZerg,CommandUIHarnessConfirmProtoss,CommandUIHarnessConfirmTerran,CommandUIHarnessConfirmZerg,CommandUIHarnessMoveProtoss,CommandUIHarnessMoveTerran,CommandUIHarnessMoveZerg,CommandUIHarnessRallyProtoss,CommandUIHarnessRallyTerran,CommandUIHarnessRallyZerg,GimbalZTurret,TerrainMgr,VultureDOMParked
+Model=BelShirBeachShoreline,BelShirCliffShoreline,DefaultLava
+Sound=Emitter_WaterCalm
 

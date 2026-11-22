@@ -229,6 +229,7 @@
 <Unit id="WarPig"/>
 <Unit id="DevilDog"/>
 <Unit id="InfestedTerranCampaign"/>
+<Unit id="Wraith"/>
 <Unit id="DominionKillTeam"/>
 <Unit id="Firebat"/>
 <Unit id="Goliath"/>
@@ -265,7 +266,9 @@
 <Unit id="Separatist3"/>
 <Unit id="Separatist2"/>
 <Unit id="SiegeTank2"/>
+<Unit id="Vulture3"/>
 <Unit id="Armory2"/>
+<Unit id="Diamondback3"/>
 <Unit id="KorhalPalaceTurret2"/>
 <Unit id="SupplyDepot2"/>
 </Preload>

@@ -169,9 +169,6 @@ void InitGlobals () {
     gv_rebelMarinesPing1 = c_invalidPingId;
     gv_rebelMarinesPing2 = c_invalidPingId;
     gv_rebelMarinesPing3 = c_invalidPingId;
-    gv_rebelMarinesBeacon01 = UnitFromId(1160);
-    gv_rebelMarinesBeacon02 = UnitFromId(1113);
-    gv_rebelMarinesBeacon03 = UnitFromId(856);
     gv_zergFirstAttackWaveTimer = TimerCreate();
     gv_tenMinuteWarning = TimerCreate();
     gv_fiveMinuteWarning = TimerCreate();
@@ -640,8 +637,6 @@ bool gt_Init03Units_Func (bool testConds, bool runActions) {
     UnitSetPropertyFixed(UnitFromId(796), c_unitPropLifePercent, 89.0);
     UnitSetState(UnitFromId(795), c_unitStateTargetable, false);
     UnitSetState(UnitFromId(796), c_unitStateTargetable, false);
-    UnitIssueOrder(UnitFromId(788), Order(AbilityCommand("move", 2)), c_orderQueueReplace);
-    UnitSetState(UnitFromId(788), c_unitStateTargetable, false);
     auto36831936_g = UnitGroup("DestructibleBullhornLights", gv_pLAYER09_COLONISTS, RegionEntireMap(), UnitFilter(0, 0, (1 << c_targetFilterMissile), (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0);
     auto36831936_u = UnitGroupCount(auto36831936_g, c_unitCountAll);
     for (;; auto36831936_u -= 1) {
@@ -1471,10 +1466,7 @@ bool gt_TaurenMarineSighted_Func (bool testConds, bool runActions) {
 
     TriggerEnable(TriggerGetCurrent(), false);
     Wait(3.0, c_timeGame);
-    UnitIssueOrder(UnitFromId(788), OrderTargetingUnit(AbilityCommand("move", 0), UnitFromId(1167)), c_orderQueueReplace);
     Wait(0.75, c_timeGame);
-    SoundPlayOnUnit(SoundLink("Medivac_Load", 0), PlayerGroupAll(), UnitFromId(1167), 0.0, 100.0, 0.0);
-    UnitRemove(UnitFromId(788));
     TriggerEnable(gt_TaurenOuthouseLaunch, true);
     return true;
 }
@@ -1497,34 +1489,26 @@ bool gt_TaurenOuthouseLaunch_Func (bool testConds, bool runActions) {
 
     if ((TriggerGetEvalCount(TriggerGetCurrent()) == 0)) {
         SoundPlay(SoundLink("UI_ChallengeCountdown", -1), PlayerGroupAll(), 100.0, 0.0);
-        TextTagCreate(StringExternal("Param/Value/15C552A2"), 24, UnitGetPosition(UnitFromId(1167)), 1.0, true, false, PlayerGroupAll());
         TextTagSetVelocity(TextTagLastCreated(), 0.5, 90.0);
         TextTagSetTime(TextTagLastCreated(), c_textTagTimeDuration, 2.0);
     }
 
     if ((TriggerGetEvalCount(TriggerGetCurrent()) == 1)) {
         SoundPlay(SoundLink("UI_ChallengeCountdown", -1), PlayerGroupAll(), 100.0, 0.0);
-        TextTagCreate(StringExternal("Param/Value/E7BF84D7"), 24, UnitGetPosition(UnitFromId(1167)), 1.0, true, false, PlayerGroupAll());
         TextTagSetVelocity(TextTagLastCreated(), 0.5, 90.0);
         TextTagSetTime(TextTagLastCreated(), c_textTagTimeDuration, 2.0);
     }
 
     if ((TriggerGetEvalCount(TriggerGetCurrent()) == 2)) {
         TriggerEnable(TriggerGetCurrent(), false);
-        VisRevealArea(gv_pLAYER01_USER, RegionCircle(UnitGetPosition(UnitFromId(1167)), 5.0), 6.0, false);
-        UnitSetState(UnitFromId(1167), c_unitStateSelectable, false);
-        UnitSelect(UnitFromId(1167), gv_pLAYER01_USER, false);
         SoundPlay(SoundLink("UI_ChallengeCountdown", -1), PlayerGroupAll(), 100.0, 0.0);
-        TextTagCreate(StringExternal("Param/Value/44A00372"), 24, UnitGetPosition(UnitFromId(1167)), 1.0, true, false, PlayerGroupAll());
         TextTagSetVelocity(TextTagLastCreated(), 0.5, 90.0);
         TextTagSetTime(TextTagLastCreated(), c_textTagTimeDuration, 2.0);
         Wait(2.5, c_timeGame);
         libWoLC_gf_SetStoryStateBoolean("TaurenOutHouseActivated", true);
         SoundPlay(SoundLink("TUISecret", -1), PlayerGroupAll(), 100.0, 0.0);
-        TextTagCreate(StringExternal("Param/Value/F6B6EFD6"), 24, UnitGetPosition(UnitFromId(1167)), 1.0, true, false, PlayerGroupAll());
         TextTagSetVelocity(TextTagLastCreated(), 0.5, 90.0);
         TextTagSetTime(TextTagLastCreated(), c_textTagTimeDuration, 2.0);
-        UnitIssueOrder(UnitFromId(1167), Order(AbilityCommand("TaurenOuthouseLiftoff", 0)), c_orderQueueReplace);
     }
 
     return true;
@@ -1534,7 +1518,6 @@ bool gt_TaurenOuthouseLaunch_Func (bool testConds, bool runActions) {
 void gt_TaurenOuthouseLaunch_Init () {
     gt_TaurenOuthouseLaunch = TriggerCreate("gt_TaurenOuthouseLaunch_Func");
     TriggerEnable(gt_TaurenOuthouseLaunch, false);
-    TriggerAddEventUnitClick(gt_TaurenOuthouseLaunch, UnitRefFromUnit(UnitFromId(1167)), c_playerAny);
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -4213,14 +4196,6 @@ bool gt_AchievementHatcheriesDestroyed_Func (bool testConds, bool runActions) {
 //--------------------------------------------------------------------------------------------------
 void gt_AchievementHatcheriesDestroyed_Init () {
     gt_AchievementHatcheriesDestroyed = TriggerCreate("gt_AchievementHatcheriesDestroyed_Func");
-    TriggerAddEventUnitDied(gt_AchievementHatcheriesDestroyed, UnitRefFromUnit(UnitFromId(122)));
-    TriggerAddEventUnitDied(gt_AchievementHatcheriesDestroyed, UnitRefFromUnit(UnitFromId(88)));
-    TriggerAddEventUnitDied(gt_AchievementHatcheriesDestroyed, UnitRefFromUnit(UnitFromId(259)));
-    TriggerAddEventUnitDied(gt_AchievementHatcheriesDestroyed, UnitRefFromUnit(UnitFromId(198)));
-    TriggerAddEventUnitDied(gt_AchievementHatcheriesDestroyed, UnitRefFromUnit(UnitFromId(93)));
-    TriggerAddEventUnitDied(gt_AchievementHatcheriesDestroyed, UnitRefFromUnit(UnitFromId(57)));
-    TriggerAddEventUnitDied(gt_AchievementHatcheriesDestroyed, UnitRefFromUnit(UnitFromId(164)));
-    TriggerAddEventUnitDied(gt_AchievementHatcheriesDestroyed, UnitRefFromUnit(UnitFromId(119)));
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -4651,7 +4626,6 @@ bool gt_BriefingQ_Func (bool testConds, bool runActions) {
     TriggerQueueEnter();
     gv_inCinematic = true;
     gv_gameOver = true;
-    UnitRemove(UnitFromId(788));
     UnitPauseAll(true);
     AITimePause(true);
     GameTimeOfDayPause(true);

@@ -5,7 +5,7 @@
         <color value="255,255,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="98.5827,74.2683"/>
+            <center value="146.5827,154.2683"/>
             <radius value="6.2468"/>
         </shape>
     </region>
@@ -14,7 +14,7 @@
         <color value="255,255,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="66.964,71.5666"/>
+            <center value="114.964,151.5666"/>
             <radius value="6.8596"/>
         </shape>
     </region>
@@ -23,7 +23,7 @@
         <color value="255,255,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="51.088,65.338"/>
+            <center value="99.088,145.338"/>
             <radius value="6.4645"/>
         </shape>
     </region>
@@ -32,7 +32,7 @@
         <color value="255,255,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="58.5021,90.4545"/>
+            <center value="106.5021,170.4545"/>
             <radius value="4.711"/>
         </shape>
     </region>
@@ -41,7 +41,7 @@
         <color value="255,255,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="74.033,92.2702"/>
+            <center value="122.033,172.2702"/>
             <radius value="4.5278"/>
         </shape>
     </region>
@@ -50,7 +50,7 @@
         <color value="255,255,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="42.746,46.4953"/>
+            <center value="90.746,126.4953"/>
             <radius value="6.4645"/>
         </shape>
     </region>
@@ -59,31 +59,31 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="86.6491,62.033"/>
+            <center value="134.6491,142.033"/>
             <radius value="6.854"/>
         </shape>
         <shape type="circle">
-            <center value="84.0808,82.3037"/>
+            <center value="132.0808,162.3037"/>
             <radius value="5.845"/>
         </shape>
         <shape type="circle">
-            <center value="95.5087,75.4797"/>
+            <center value="143.5087,155.4797"/>
             <radius value="6.2058"/>
         </shape>
         <shape type="circle">
-            <center value="93.0368,70.1914"/>
+            <center value="141.0368,150.1914"/>
             <radius value="8.1762"/>
         </shape>
         <shape type="circle">
-            <center value="85.31,81.8747"/>
+            <center value="133.31,161.8747"/>
             <radius value="6.87"/>
         </shape>
         <shape type="circle">
-            <center value="101.4746,77.0515"/>
+            <center value="149.4746,157.0515"/>
             <radius value="8.1083"/>
         </shape>
         <shape type="circle">
-            <center value="78.0622,53.9304"/>
+            <center value="126.0622,133.9304"/>
             <radius value="8.2885"/>
         </shape>
     </region>
@@ -92,23 +92,23 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="59.8242,51.0456"/>
+            <center value="107.8242,131.0456"/>
             <radius value="6.7875"/>
         </shape>
         <shape type="circle">
-            <center value="52.4384,59.4504"/>
+            <center value="100.4384,139.4504"/>
             <radius value="6.9794"/>
         </shape>
         <shape type="circle">
-            <center value="43.6174,65.0468"/>
+            <center value="91.6174,145.0468"/>
             <radius value="6.097"/>
         </shape>
         <shape type="circle">
-            <center value="70.1938,44.6401"/>
+            <center value="118.1938,124.6401"/>
             <radius value="7.2521"/>
         </shape>
         <shape type="circle">
-            <center value="65.0053,37.0522"/>
+            <center value="113.0053,117.0522"/>
             <radius value="8.851"/>
         </shape>
     </region>
@@ -116,7 +116,7 @@
         <name value="P2 Nydus Canal Spawn"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="23.008,43.125"/>
+            <center value="71.008,123.125"/>
             <radius value="2.0927"/>
         </shape>
     </region>
@@ -124,7 +124,7 @@
         <name value="P3 Nydus Canal Spawn"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="31.9926,87.0412"/>
+            <center value="79.9926,167.0412"/>
             <radius value="2.4042"/>
         </shape>
     </region>
@@ -132,7 +132,7 @@
         <name value="P4 Nydus Canal Spawn"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="76.1662,100.4687"/>
+            <center value="124.1662,180.4687"/>
             <radius value="1.8864"/>
         </shape>
     </region>
@@ -140,7 +140,7 @@
         <name value="Intro Cinematic Marines 2"/>
         <invisible/>
         <shape type="circle">
-            <center value="53.3273,58.2543"/>
+            <center value="101.3273,138.2543"/>
             <radius value="2.2233"/>
         </shape>
     </region>
@@ -148,7 +148,7 @@
         <name value="Intro Cinematic Marines 1"/>
         <invisible/>
         <shape type="circle">
-            <center value="95.7353,71.684"/>
+            <center value="143.7353,151.684"/>
             <radius value="2.2233"/>
         </shape>
     </region>
@@ -157,7 +157,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="93.943,69.5507"/>
+            <center value="141.943,149.5507"/>
             <radius value="3.9367"/>
         </shape>
     </region>
@@ -166,7 +166,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="68.7978,32.7556"/>
+            <center value="116.7978,112.7556"/>
             <radius value="4.4084"/>
         </shape>
     </region>
@@ -175,7 +175,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="56.1552,54.5561"/>
+            <center value="104.1552,134.5561"/>
             <radius value="3.992"/>
         </shape>
     </region>
@@ -184,7 +184,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="69.4606,42.7263"/>
+            <center value="117.4606,122.7263"/>
             <radius value="4.5046"/>
         </shape>
     </region>
@@ -193,7 +193,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="36.9916,69.8022"/>
+            <center value="84.9916,149.8022"/>
             <radius value="5.6943"/>
         </shape>
     </region>
@@ -202,7 +202,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="75.1362,76.657"/>
+            <center value="123.1362,156.657"/>
             <radius value="4.7922"/>
         </shape>
     </region>
@@ -211,7 +211,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="106.3732,80.2216"/>
+            <center value="154.3732,160.2216"/>
             <radius value="5.2387"/>
         </shape>
     </region>
@@ -220,7 +220,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="53.0571,68.0627"/>
+            <center value="101.0571,148.0627"/>
             <radius value="5.574"/>
         </shape>
     </region>
@@ -229,7 +229,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="64.842,71.9697"/>
+            <center value="112.842,151.9697"/>
             <radius value="5.9802"/>
         </shape>
     </region>
@@ -238,7 +238,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="47.292,58.5937"/>
+            <center value="95.292,138.5937"/>
             <radius value="5.6777"/>
         </shape>
     </region>
@@ -247,7 +247,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="76.367,55.122"/>
+            <center value="124.367,135.122"/>
             <radius value="4.4575"/>
         </shape>
     </region>
@@ -256,7 +256,7 @@
         <color value="255,255,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="38.8605,59.906"/>
+            <center value="86.8605,139.906"/>
             <radius value="5.5424"/>
         </shape>
     </region>
@@ -265,7 +265,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="90.3532,38.4223"/>
+            <center value="138.3532,118.4223"/>
             <radius value="4.5341"/>
         </shape>
     </region>
@@ -274,7 +274,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="83.8903,27.1906"/>
+            <center value="131.8903,107.1906"/>
             <radius value="4.5341"/>
         </shape>
     </region>
@@ -283,7 +283,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="93.585,47.542"/>
+            <center value="141.585,127.542"/>
             <radius value="4.5341"/>
         </shape>
     </region>
@@ -292,7 +292,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="83.9843,82.8276"/>
+            <center value="131.9843,162.8276"/>
             <radius value="4.7922"/>
         </shape>
     </region>
@@ -301,7 +301,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="93.2663,77.7175"/>
+            <center value="141.2663,157.7175"/>
             <radius value="4.7922"/>
         </shape>
     </region>
@@ -309,13 +309,13 @@
         <name value="Muta Spawn - Last Wave NW"/>
         <color value="255,255,0,0"/>
         <shape type="rect">
-            <quad value="18.0053,104.2614,21.6186,107.9724"/>
+            <quad value="66.0053,184.2614,69.6186,187.9724"/>
         </shape>
     </region>
     <region id="3">
         <name value="Rescue Rebel Marines 02"/>
         <shape type="circle">
-            <center value="56.83,76.8212"/>
+            <center value="104.83,156.8212"/>
             <radius value="4.0788"/>
         </shape>
     </region>
@@ -324,7 +324,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="104.716,39.6184"/>
+            <center value="152.716,119.6184"/>
             <radius value="4.5341"/>
         </shape>
     </region>
@@ -333,7 +333,7 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="33.7058,74.5007"/>
+            <center value="81.7058,154.5007"/>
             <radius value="4.3237"/>
         </shape>
     </region>
@@ -342,7 +342,7 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="64.262,72.9313"/>
+            <center value="112.262,152.9313"/>
             <radius value="4.5534"/>
         </shape>
     </region>
@@ -351,7 +351,7 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="48.2468,25.635"/>
+            <center value="96.2468,105.635"/>
             <radius value="5.91"/>
         </shape>
     </region>
@@ -360,7 +360,7 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="40.1242,59.8317"/>
+            <center value="88.1242,139.8317"/>
             <radius value="5.91"/>
         </shape>
     </region>
@@ -369,7 +369,7 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="111.1384,67.5065"/>
+            <center value="159.1384,147.5065"/>
             <radius value="5.91"/>
         </shape>
     </region>
@@ -378,7 +378,7 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="92.4755,76.5617"/>
+            <center value="140.4755,156.5617"/>
             <radius value="5.91"/>
         </shape>
     </region>
@@ -387,7 +387,7 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="76.5207,35.4711"/>
+            <center value="124.5207,115.4711"/>
             <radius value="6.8352"/>
         </shape>
     </region>
@@ -396,7 +396,7 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="92.8918,52.0087"/>
+            <center value="140.8918,132.0087"/>
             <radius value="6.8352"/>
         </shape>
     </region>
@@ -405,7 +405,7 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="90.7927,38.2163"/>
+            <center value="138.7927,118.2163"/>
             <radius value="6.8352"/>
         </shape>
     </region>
@@ -413,7 +413,7 @@
         <name value="End Game P02 Nydus Spawn 1"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="24.7102,26.4833"/>
+            <center value="72.7102,106.4833"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -421,7 +421,7 @@
         <name value="End Game P02 Nydus Spawn 2"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="28.7626,34.17"/>
+            <center value="76.7626,114.17"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -429,7 +429,7 @@
         <name value="End Game P02 Nydus Spawn 3"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="36.3112,31.5981"/>
+            <center value="84.3112,111.5981"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -437,7 +437,7 @@
         <name value="End Game P03 Nydus Spawn 1"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="43.3872,95.0888"/>
+            <center value="91.3872,175.0888"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -445,7 +445,7 @@
         <name value="End Game P03 Nydus Spawn 2"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="36.953,90.3322"/>
+            <center value="84.953,170.3322"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -453,7 +453,7 @@
         <name value="End Game P03 Nydus Spawn 3"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="27.9707,91.575"/>
+            <center value="75.9707,171.575"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -461,7 +461,7 @@
         <name value="End Game P03 Nydus Spawn 4"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="33.9558,78.443"/>
+            <center value="81.9558,158.443"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -469,7 +469,7 @@
         <name value="End Game P04 Nydus Spawn 1"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="104.8862,92.8786"/>
+            <center value="152.8862,172.8786"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -477,7 +477,7 @@
         <name value="End Game P04 Nydus Spawn 2"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="96.8725,99.086"/>
+            <center value="144.8725,179.086"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -485,7 +485,7 @@
         <name value="End Game P04 Nydus Spawn 3"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="89.028,91.8364"/>
+            <center value="137.028,171.8364"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -493,7 +493,7 @@
         <name value="End Game P04 Nydus Spawn 4"/>
         <color value="255,128,0,128"/>
         <shape type="circle">
-            <center value="81.9118,97.5476"/>
+            <center value="129.9118,177.5476"/>
             <radius value="2.384"/>
         </shape>
     </region>
@@ -502,26 +502,26 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="66.9267,44.7775"/>
+            <center value="114.9267,124.7775"/>
             <radius value="6.661"/>
         </shape>
         <shape type="circle">
-            <center value="83.4038,58.0063"/>
+            <center value="131.4038,138.0063"/>
             <radius value="6.9616"/>
         </shape>
         <shape type="circle">
-            <center value="75.721,51.8041"/>
+            <center value="123.721,131.8041"/>
             <radius value="6.661"/>
         </shape>
         <shape type="circle">
-            <center value="65.8642,35.0615"/>
+            <center value="113.8642,115.0615"/>
             <radius value="6.661"/>
         </shape>
     </region>
     <region id="1">
         <name value="Tauren Marine Sighted"/>
         <shape type="circle">
-            <center value="54.8986,103.357"/>
+            <center value="102.8986,183.357"/>
             <radius value="8.592"/>
         </shape>
     </region>
@@ -529,14 +529,14 @@
         <name value="Muta Spawn - Last Wave NE"/>
         <color value="255,255,0,0"/>
         <shape type="rect">
-            <quad value="114.3793,104.3085,117.9926,108.0195"/>
+            <quad value="162.3793,184.3085,165.9926,188.0195"/>
         </shape>
     </region>
     <region id="63">
         <name value="Muta Spawn - Last Wave SW"/>
         <color value="255,255,0,0"/>
         <shape type="rect">
-            <quad value="18.0251,12.019,21.6384,15.73"/>
+            <quad value="66.0251,92.019,69.6384,95.73"/>
         </shape>
     </region>
     <region id="64">
@@ -544,7 +544,7 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="97.2512,30.0166"/>
+            <center value="145.2512,110.0166"/>
             <radius value="4.5341"/>
         </shape>
     </region>
@@ -552,15 +552,15 @@
         <name value="Spine Crawler Bullies 01"/>
         <color value="255,255,255,0"/>
         <shape type="circle">
-            <center value="33.8662,54.2302"/>
+            <center value="81.8662,134.2302"/>
             <radius value="2.1376"/>
         </shape>
         <shape type="circle">
-            <center value="40.09,67.9785"/>
+            <center value="88.09,147.9785"/>
             <radius value="2.1376"/>
         </shape>
         <shape type="circle">
-            <center value="83.0095,80.9914"/>
+            <center value="131.0095,160.9914"/>
             <radius value="2.1376"/>
         </shape>
     </region>
@@ -568,42 +568,42 @@
         <name value="Spine Crawler Bullies 02"/>
         <color value="255,0,255,0"/>
         <shape type="circle">
-            <center value="95.8908,80.1538"/>
+            <center value="143.8908,160.1538"/>
             <radius value="2.1376"/>
         </shape>
         <shape type="circle">
-            <center value="70.0275,76.083"/>
+            <center value="118.0275,156.083"/>
             <radius value="2.1376"/>
         </shape>
         <shape type="circle">
-            <center value="51.0556,68.8"/>
+            <center value="99.0556,148.8"/>
             <radius value="2.1376"/>
         </shape>
         <shape type="circle">
-            <center value="45.1108,60.135"/>
+            <center value="93.1108,140.135"/>
             <radius value="2.1376"/>
         </shape>
         <shape type="circle">
-            <center value="99.9804,70.994"/>
+            <center value="147.9804,150.994"/>
             <radius value="2.1376"/>
         </shape>
     </region>
     <region id="67">
         <name value="Spine Crawler Bullies 03"/>
         <shape type="circle">
-            <center value="91.6511,72.2517"/>
+            <center value="139.6511,152.2517"/>
             <radius value="2.1376"/>
         </shape>
         <shape type="circle">
-            <center value="78.9348,57.141"/>
+            <center value="126.9348,137.141"/>
             <radius value="2.1376"/>
         </shape>
         <shape type="circle">
-            <center value="74.0764,48.1086"/>
+            <center value="122.0764,128.1086"/>
             <radius value="2.1376"/>
         </shape>
         <shape type="circle">
-            <center value="52.9765,58.0412"/>
+            <center value="100.9765,138.0412"/>
             <radius value="2.1376"/>
         </shape>
     </region>
@@ -612,7 +612,7 @@
         <color value="255,255,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="108.0512,81.2001"/>
+            <center value="156.0512,161.2001"/>
             <radius value="5.5424"/>
         </shape>
     </region>
@@ -620,7 +620,7 @@
         <name value="Victory Cine - Truck"/>
         <invisible/>
         <shape type="rect">
-            <quad value="93.9843,44.0356,95.9926,46.0625"/>
+            <quad value="141.9843,124.0356,143.9926,126.0625"/>
         </shape>
     </region>
     <region id="70">
@@ -628,21 +628,21 @@
         <color value="255,128,0,128"/>
         <invisible/>
         <shape type="circle">
-            <center value="37.9611,50.7912"/>
+            <center value="85.9611,130.7912"/>
             <radius value="4.7922"/>
         </shape>
     </region>
     <region id="71">
         <name value="Rescue Rebel Marines 03"/>
         <shape type="circle">
-            <center value="27.4282,64.578"/>
+            <center value="75.4282,144.578"/>
             <radius value="5.2941"/>
         </shape>
     </region>
     <region id="72">
         <name value="Rescue Rebel Marines 01"/>
         <shape type="circle">
-            <center value="114.0803,72.255"/>
+            <center value="162.0803,152.255"/>
             <radius value="3.6247"/>
         </shape>
     </region>
@@ -651,7 +651,7 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="rect">
-            <quad value="17.8896,18.6115,48.262,39.469"/>
+            <quad value="65.8896,98.6115,96.262,119.469"/>
         </shape>
     </region>
     <region id="74">
@@ -659,10 +659,10 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="rect">
-            <quad value="78.2392,87.2114,114.8488,107.789"/>
+            <quad value="126.2392,167.2114,162.8488,187.789"/>
         </shape>
         <shape type="circle">
-            <center value="57.7807,89.513"/>
+            <center value="105.7807,169.513"/>
             <radius value="7.6271"/>
         </shape>
     </region>
@@ -671,25 +671,25 @@
         <color value="255,0,0,0"/>
         <invisible/>
         <shape type="circle">
-            <center value="41.2497,91.4011"/>
+            <center value="89.2497,171.4011"/>
             <radius value="11.2778"/>
         </shape>
         <shape type="circle">
-            <center value="29.619,97.952"/>
+            <center value="77.619,177.952"/>
             <radius value="7.1684"/>
         </shape>
         <shape type="circle">
-            <center value="32.4062,88.46"/>
+            <center value="80.4062,168.46"/>
             <radius value="7.633"/>
         </shape>
     </region>
     <region id="13">
         <name value="Workers Minerals"/>
         <shape type="rect">
-            <quad value="95.0354,27.1601,102.9941,31.196"/>
+            <quad value="143.0354,107.1601,150.9941,111.196"/>
         </shape>
         <shape type="rect">
-            <quad value="100.0227,30.7812,103.0227,35.7812"/>
+            <quad value="148.0227,110.7812,151.0227,115.7812"/>
         </shape>
     </region>
 </Regions>
