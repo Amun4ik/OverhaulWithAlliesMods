@@ -76,22 +76,21 @@
         <name value="RoadBlockReveal"/>
         <color value="255,0,0,0"/>
         <shape type="circle">
-            <center value="147.8896,109.7282"/>
+            <center value="156.5,89.5"/>
             <radius value="4.5895"/>
         </shape>
         <shape type="circle">
-            <center value="151.4716,107.9055"/>
+            <center value="161.5,91"/>
             <radius value="4.5895"/>
         </shape>
         <shape type="circle">
-            <center value="148.034,106.297"/>
+            <center value="164,86"/>
             <radius value="4.5895"/>
         </shape>
     </region>
     <region id="21">
         <name value="Great Escape Triggered"/>
         <color value="255,0,128,0"/>
-        <invisible/>
         <shape type="circle">
             <center value="82.349,154.671"/>
             <radius value="7.7734"/>
@@ -100,7 +99,6 @@
     <region id="28">
         <name value="Great Escape Reveal"/>
         <color value="255,0,0,0"/>
-        <invisible/>
         <shape type="circle">
             <center value="90.4565,163.2592"/>
             <radius value="8"/>
@@ -170,11 +168,11 @@
         <name value="Reveal Intro Canyon04"/>
         <color value="255,0,0,0"/>
         <shape type="circle">
-            <center value="110,35.5"/>
+            <center value="114.5,80"/>
             <radius value="4.5"/>
         </shape>
         <shape type="circle">
-            <center value="115,28"/>
+            <center value="118.5,78"/>
             <radius value="5.5"/>
         </shape>
     </region>
@@ -227,17 +225,17 @@
         <name value="RoadblockAgro01"/>
         <color value="255,0,128,0"/>
         <shape type="rect">
-            <quad value="125.75,50.25,131.25,55.75"/>
+            <quad value="128.0002,51.5002,133.5002,57.0002"/>
         </shape>
         <shape type="rect">
-            <quad value="125.25,54.75,130.75,60.25"/>
+            <quad value="127.5002,56.0002,133.0002,61.5002"/>
         </shape>
     </region>
     <region id="57">
         <name value="Ghost Town Reveal"/>
         <color value="255,0,0,0"/>
         <shape type="circle">
-            <center value="147.4321,147.899"/>
+            <center value="166.5002,151.5002"/>
             <radius value="11"/>
         </shape>
     </region>
@@ -411,11 +409,11 @@
         <name value="Reveal RightSide Canyon01"/>
         <color value="255,0,0,0"/>
         <shape type="circle">
-            <center value="156.5905,100.6223"/>
+            <center value="152.057,61.193"/>
             <radius value="7"/>
         </shape>
         <shape type="circle">
-            <center value="158.4772,109.2365"/>
+            <center value="153.9436,69.8073"/>
             <radius value="7"/>
         </shape>
     </region>
@@ -558,7 +556,7 @@
     <region id="8">
         <name value="Entering Ghost town"/>
         <shape type="circle">
-            <center value="151.589,143.575"/>
+            <center value="109.5002,63.0002"/>
             <radius value="5"/>
         </shape>
     </region>

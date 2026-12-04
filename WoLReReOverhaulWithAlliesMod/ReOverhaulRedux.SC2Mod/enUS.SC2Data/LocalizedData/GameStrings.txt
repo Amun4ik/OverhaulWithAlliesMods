@@ -44,6 +44,8 @@ Button/Name/AlliedAIDefensive=Defensive Mode
 Button/Name/AlliedAIForceAttack=Force to Attack
 Button/Name/AlliedAINormal=Normal Mode
 Button/Name/AlliedControlInfo=Raynor's Raiders: Mission Information
+Button/Name/AttachControlTower=Attach Control Tower
+Button/Name/AttachMachineShop=Attach Machine Shop
 Button/Name/Banshee=Calldown Banshee
 Button/Name/Battlecruiser=Calldown Battlecruiser
 Button/Name/BuildCyclone=Manufacture Cyclone
@@ -236,10 +238,12 @@ Button/Tooltip/Separatist3=General-purpose infantry.<n/><n/><c val="#ColorAttack
 Button/Tooltip/Separatist4=General-purpose infantry.<n/><n/><c val="#ColorAttackInfo">Can attack ground and air units.</c>
 Button/Tooltip/Separatist5=General-purpose infantry.<n/><n/><c val="#ColorAttackInfo">Can attack ground and air units.</c>
 Button/Tooltip/SiegeTank3=Heavy tank. Can switch into Siege Mode to provide long-range artillery support.<n/><n/><c val="FFFF8A">Can attack ground units.</c>
+Button/Tooltip/SiegeTank4=Heavy tank. Can switch into Siege Mode to provide long-range artillery support.<n/><n/><c val="FFFF8A">Can attack ground units.</c>
 Button/Tooltip/SlivanPuke=Doctor use acid acid missile onto the ground that damages and slows units in the area.
 Button/Tooltip/SpaceCowSmall=Zerg on field support. Can mend nearby zerg, and creates a toxic pool.
 Button/Tooltip/Stalker2=Ranged attack strider. Can use Blink.<n/><n/><c val="ffff8a">Can attack ground and air units.</c>
 Button/Tooltip/Stetmann=Jezik can heal and repair at lightning speed. Also can take control over weak minded enemy. <n/><n/><c val="#ColorAttackInfo">Has no attack.</c><n/>
+Button/Tooltip/StoneZealot2=Ancient guardian. You must destroy it to liberate the Artifact.
 Button/Tooltip/StrikeTrooper=General-purpose infantry. Can use Defense Matrix.<n/><n/><c val="#ColorAttackInfo">Can attack ground and air units.</c>
 Button/Tooltip/SupplyDepot2=Provides supply.<n/>Supply allows you to create more units.<n/>Supply Depots can be lowered to allow units to walk over them.
 Button/Tooltip/SupplyDepot22=Provides supply.<n/>Supply allows you to create more units.<n/>Supply Depots can be lowered to allow units to walk over them.
@@ -508,8 +512,7 @@ Param/Value/lib_7D432011_C95425DE=<c val="FF0000">
 Param/Value/lib_7D432011_F4E42484=<c val="FF0000">
 RequirementNode/Tooltip/And2589852481CountUnitArmory2CompleteOnly=Attached Tech Lab
 RequirementNode/Tooltip/And2589852481CountUnitArmory2CompleteOnlyOrCountUnitBarracksTechLabCompleteOnlyAtUnitCountUnitBarracksTechReactorCompleteOnlyAtUnit=Attached Tech Lab
-RequirementNode/Tooltip/CountUnitSupplyDepot22CompleteOnly2589852481=Attached Tech Lab
-RequirementNode/Tooltip/CountUnitSupplyDepot2CompleteOnly2589852481=Attached Tech Lab
+RequirementNode/Tooltip/CountUnitArmoryCompleteOnly2589852481=Attached Tech Lab
 RequirementNode/Tooltip/Or2589852481CountUnitBarracksTechLabCompleteOnlyAtUnitCountUnitBarracksTechReactorCompleteOnlyAtUnitCountUpgradeAdvancedMedicTrainingCompleteOnlyCountUpgradeDominionForcesCompleteOnly=Attached Tech Lab
 Unit/LifeArmorName/CritterGroundArmor=Zerg Ground Carapace
 Unit/LifeArmorName/ZergGroundArmor=Zerg Ground Carapace
@@ -613,11 +616,13 @@ Unit/Name/Separatist4=Flamer Trooper
 Unit/Name/Separatist5=Melee Trooper
 Unit/Name/SiegeTank2=Bastion Tank
 Unit/Name/SiegeTank3=Beastslayer Self-Propelled Gun
+Unit/Name/SiegeTank4=Apocalypse Tank
 Unit/Name/SiegeTankDominion=Siege Breaker
 Unit/Name/SpaceCowSmall=Mendlisk
 Unit/Name/Stalker2=Slayer
 Unit/Name/StalkerWeapon2=Stalker
 Unit/Name/Stetmann=Jezik
+Unit/Name/StoneZealot2=Avatar of the Emperor
 Unit/Name/Supplicant=Votary
 Unit/Name/SupplyDepot2=Machine Shop
 Unit/Name/SupplyDepot22=Control Tower
@@ -662,7 +667,6 @@ Upgrade/Name/RebellionForces=Rebellion Forces
 Upgrade/Name/ToshGoons=Tosh Goons
 Upgrade/Name/TychusBoys=Tychus Boys
 Upgrade/Name/TychusBoys2=Player Faction
-Weapon/Name/90mmCannons=70mm Cannons
 Weapon/Name/90mmCannons2=70mm Cannons
 Weapon/Name/90mmCannons3=180mm Cannons
 Weapon/Name/ATALaserBattery=Light Laser Battery
@@ -719,6 +723,8 @@ Weapon/Name/Separatist4=CPO-04 Salamander Flamethrower
 Weapon/Name/Separatist5=Negotiator
 Weapon/Name/SpaceCowMedium=Infested Terran Barrage
 Weapon/Name/SpaceCowSmallMelee=Unmending Bite
+Weapon/Name/StoneZealot2=Eye Beams
+Weapon/Name/StoneZealotEyeBlast2=Eye Beams
 Weapon/Name/SupplicantWeapon=Blood Orb
 Weapon/Name/TitanMechGun2=LB-10 Gatling Minigun
 Weapon/Name/TwinIbiksCannon2=Quad Ganho Cannons

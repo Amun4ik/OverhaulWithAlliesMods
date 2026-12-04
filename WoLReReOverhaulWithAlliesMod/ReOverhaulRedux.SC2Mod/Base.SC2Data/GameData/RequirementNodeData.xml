@@ -7,22 +7,15 @@
         <OperandArray value="CountUnitArmory2CompleteOnly"/>
         <OperandArray value="OrCountUnitBarracksTechLabCompleteOnlyAtUnitCountUnitBarracksTechReactorCompleteOnlyAtUnit"/>
     </CRequirementAnd>
-    <CRequirementAnd id="AndOr2589852481CountUnitFactoryTechLabCompleteOnlyAtUnitCountUnitFactoryTechReactorCompleteOnlyAtUnitCountUnitSupplyDepot2CompleteOnly">
-        <OperandArray value="Or2589852481CountUnitFactoryTechLabCompleteOnlyAtUnitCountUnitFactoryTechReactorCompleteOnlyAtUnit"/>
-        <OperandArray value="CountUnitSupplyDepot2CompleteOnly"/>
-    </CRequirementAnd>
-    <CRequirementAnd id="AndOr2589852481CountUnitFactoryTechLabCompleteOnlyAtUnitCountUnitFactoryTechReactorCompleteOnlyAtUnitCountUnitSupplyDepot2CompleteOnlyCountUnitArmoryCompleteOnly">
-        <OperandArray value="Or2589852481CountUnitFactoryTechLabCompleteOnlyAtUnitCountUnitFactoryTechReactorCompleteOnlyAtUnit"/>
-        <OperandArray value="CountUnitSupplyDepot2CompleteOnly"/>
+    <CRequirementAnd id="AndOr2589852481CountUnitStarportTechLabCompleteOnlyAtUnitCountUnitStarportTechReactorCompleteOnlyAtUnitCountUnitArmoryCompleteOnly">
+        <Tooltip value="RequirementNode/Tooltip/##id##"/>
+        <OperandArray value="Or2589852481CountUnitStarportTechLabCompleteOnlyAtUnitCountUnitStarportTechReactorCompleteOnlyAtUnit"/>
         <OperandArray value="CountUnitArmoryCompleteOnly"/>
     </CRequirementAnd>
-    <CRequirementAnd id="AndOr2589852481CountUnitStarportTechLabCompleteOnlyAtUnitCountUnitStarportTechReactorCompleteOnlyAtUnitCountUnitSupplyDepot22CompleteOnly">
+    <CRequirementAnd id="AndOr2589852481CountUnitStarportTechLabCompleteOnlyAtUnitCountUnitStarportTechReactorCompleteOnlyAtUnitCountUnitArmoryCompleteOnlyCountUnitFusionCoreCompleteOnly">
+        <Tooltip value="RequirementNode/Tooltip/##id##"/>
         <OperandArray value="Or2589852481CountUnitStarportTechLabCompleteOnlyAtUnitCountUnitStarportTechReactorCompleteOnlyAtUnit"/>
-        <OperandArray value="CountUnitSupplyDepot22CompleteOnly"/>
-    </CRequirementAnd>
-    <CRequirementAnd id="AndOr2589852481CountUnitStarportTechLabCompleteOnlyAtUnitCountUnitStarportTechReactorCompleteOnlyAtUnitCountUnitSupplyDepot22CompleteOnlyCountUnitFusionCoreCompleteOnly">
-        <OperandArray value="Or2589852481CountUnitStarportTechLabCompleteOnlyAtUnitCountUnitStarportTechReactorCompleteOnlyAtUnit"/>
-        <OperandArray value="CountUnitSupplyDepot22CompleteOnly"/>
+        <OperandArray value="CountUnitArmoryCompleteOnly"/>
         <OperandArray value="CountUnitFusionCoreCompleteOnly"/>
     </CRequirementAnd>
     <CRequirementCountBehavior id="CountBehaviorAllyAggressiveModeCompleteOnlyAtUnit">
@@ -41,21 +34,9 @@
         <Flags index="TechTreeCheat" value="0"/>
         <Count Link="Armory2" State="CompleteOnly"/>
     </CRequirementCountUnit>
-    <CRequirementCountUnit id="CountUnitSupplyDepot22CompleteOnly">
+    <CRequirementCountUnit id="CountUnitArmoryCompleteOnly2589852481">
         <Flags index="TechTreeCheat" value="0"/>
-        <Count Link="SupplyDepot22" State="CompleteOnly"/>
-    </CRequirementCountUnit>
-    <CRequirementCountUnit id="CountUnitSupplyDepot22CompleteOnly2589852481">
-        <Flags index="TechTreeCheat" value="0"/>
-        <Count Link="SupplyDepot22" State="CompleteOnly"/>
-    </CRequirementCountUnit>
-    <CRequirementCountUnit id="CountUnitSupplyDepot2CompleteOnly">
-        <Flags index="TechTreeCheat" value="0"/>
-        <Count Link="SupplyDepot2" State="CompleteOnly"/>
-    </CRequirementCountUnit>
-    <CRequirementCountUnit id="CountUnitSupplyDepot2CompleteOnly2589852481">
-        <Flags index="TechTreeCheat" value="0"/>
-        <Count Link="SupplyDepot2" State="CompleteOnly"/>
+        <Count Link="Armory" State="CompleteOnly"/>
     </CRequirementCountUnit>
     <CRequirementCountUpgrade id="CountUpgradeDominionForcesCompleteOnly">
         <Flags index="TechTreeCheat" value="0"/>
@@ -82,7 +63,6 @@
         <Count Link="TychusBoys" State="CompleteOnly"/>
     </CRequirementCountUpgrade>
     <CRequirementLT id="LTCountUnitBroodlingEscortQueuedOrBetterAtUnit4">
-        <Tooltip value="RequirementNode/Tooltip/##id##"/>
         <OperandArray index="0" value="CountUnitBroodlingEscortQueuedOrBetterAtUnit"/>
         <OperandArray index="1" value="4"/>
     </CRequirementLT>

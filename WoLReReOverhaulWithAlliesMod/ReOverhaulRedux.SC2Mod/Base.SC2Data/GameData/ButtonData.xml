@@ -42,6 +42,8 @@
         <Icon value="Assets\Textures\btn-tips-tutorial.dds"/>
         <AlertIcon value="Assets\Textures\btn-tips-tutorial.dds"/>
     </CButton>
+    <CButton id="AttachControlTower"/>
+    <CButton id="AttachMachineShop"/>
     <CButton id="BuildScienceVessel">
         <Hotkey value="Button/Hotkey/ScienceVessel"/>
     </CButton>

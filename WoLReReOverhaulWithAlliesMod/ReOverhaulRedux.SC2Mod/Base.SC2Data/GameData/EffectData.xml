@@ -1443,7 +1443,6 @@
         <AreaArray index="2" Radius="2"/>
     </CEffectDamage>
     <CEffectDamage id="CrucioShockCannonBlast2" parent="DU_WEAP">
-        <ValidatorArray value="TargetRadiusSmall"/>
         <EditorCategories value="Race:Terran"/>
         <Kind value="Ranged"/>
         <KindSplash value="Splash"/>

@@ -92,6 +92,7 @@
 <Actor id="WreckedVehicles" Variations="5"/>
 <Actor id="ColonistSupplies" Variations="9"/>
 <Actor id="ColonistSupplyCrate" Variations="4"/>
+<Actor id="ColonistHutBurntOut" Variations="2,4,6"/>
 <Actor id="TerrainObjectSpacePlatformDestructibleLargeCliffDoodad"/>
 <Actor id="TRaynor01RadarDish"/>
 <Actor id="TRaynorDumpTruck"/>
@@ -134,6 +135,7 @@
 <Soundtrack id="TRaynor03MusicOutro"/>
 <Soundtrack id="Ambience_TRaynor03Rain"/>
 <Terrain id="MarSaraEx1"/>
+<Unit id="Baneling"/>
 <Unit id="CommandCenter"/>
 <Unit id="SupplyDepot"/>
 <Unit id="Refinery"/>
@@ -143,6 +145,7 @@
 <Unit id="Bunker"/>
 <Unit id="Factory"/>
 <Unit id="AutoTurret"/>
+<Unit id="SiegeTankSieged"/>
 <Unit id="SiegeTank"/>
 <Unit id="BarracksTechLab"/>
 <Unit id="BarracksReactor"/>
@@ -150,26 +153,55 @@
 <Unit id="FactoryReactor"/>
 <Unit id="SCV"/>
 <Unit id="Marine"/>
+<Unit id="Reaper"/>
+<Unit id="Ghost"/>
+<Unit id="Marauder"/>
 <Unit id="Hellion"/>
 <Unit id="Hatchery"/>
 <Unit id="CreepTumor"/>
+<Unit id="SpawningPool"/>
+<Unit id="EvolutionChamber"/>
+<Unit id="HydraliskDen"/>
+<Unit id="UltraliskCavern"/>
+<Unit id="InfestationPit"/>
+<Unit id="BanelingNest"/>
+<Unit id="SpineCrawler"/>
 <Unit id="SporeCrawler"/>
+<Unit id="Lair"/>
+<Unit id="GreaterSpire"/>
 <Unit id="Drone"/>
 <Unit id="Zergling"/>
+<Unit id="Overlord"/>
 <Unit id="Hydralisk"/>
 <Unit id="Mutalisk"/>
+<Unit id="Ultralisk"/>
+<Unit id="Roach"/>
+<Unit id="Infestor"/>
+<Unit id="BroodLord"/>
+<Unit id="Overseer"/>
+<Unit id="CreepTumorBurrowed"/>
 <Unit id="NydusCanal"/>
+<Unit id="Ravager"/>
+<Unit id="Cyclone"/>
 <Unit id="MineralField" Variations="0,1,2,3,4,5,7,8,9"/>
 <Unit id="VespeneGeyser"/>
 <Unit id="DestructibleStreetlight" Variations="0"/>
 <Unit id="DestructibleTrafficSignal" Variations="6"/>
+<Unit id="Lurker"/>
+<Unit id="SentryGun"/>
 <Unit id="WarPig"/>
 <Unit id="DevilDog"/>
+<Unit id="HunterKiller"/>
 <Unit id="Vulture"/>
 <Unit id="DominionKillTeam"/>
+<Unit id="Firebat"/>
+<Unit id="Diamondback"/>
+<Unit id="Goliath"/>
 <Unit id="Raynor01"/>
 <Unit id="Stetmann"/>
+<Unit id="Swann"/>
 <Unit id="RaynorCommando"/>
+<Unit id="Pygalisk"/>
 <Unit id="TychusChaingun"/>
 <Unit id="Hut" Variations="0,1,2,3,7"/>
 <Unit id="PalletGas"/>
@@ -180,13 +212,46 @@
 <Unit id="Hyperion"/>
 <Unit id="ColonistBiodome" Variations="1"/>
 <Unit id="Medic"/>
+<Unit id="Swarmling"/>
+<Unit id="LocustMP"/>
+<Unit id="WarHound"/>
+<Unit id="SwarmHostSplitB"/>
+<Unit id="RoachCorpser"/>
+<Unit id="HydraliskLurker"/>
+<Unit id="HydraliskImpaler"/>
+<Unit id="HotSSwarmling"/>
+<Unit id="HotSHunter"/>
+<Unit id="HotSSplitterlingBig"/>
 <Unit id="HotSRaptor"/>
+<Unit id="RoachVile"/>
+<Unit id="MutaliskBroodlord"/>
+<Unit id="Ravasaur"/>
 <Unit id="MercMedic"/>
 <Unit id="MengskReaper"/>
+<Unit id="Impaler"/>
+<Unit id="Roachling"/>
+<Unit id="Locust"/>
+<Unit id="LocustFlying"/>
+<Unit id="KorhalPalaceTurret"/>
+<Unit id="Guardian"/>
+<Unit id="DefilerMP"/>
+<Unit id="HERC"/>
 <Unit id="HERCCompound"/>
 <Unit id="RailGunTurret"/>
 <Unit id="Separatist"/>
 <Unit id="TychusCommando2"/>
+<Unit id="SiegeTank2"/>
+<Unit id="Vulture3"/>
+<Unit id="Zergling22"/>
+<Unit id="Zergling222"/>
+<Unit id="Zergling2"/>
+<Unit id="Baneling2"/>
+<Unit id="Roach3"/>
+<Unit id="Ravager2"/>
+<Unit id="Ravager23"/>
 <Unit id="Armory2"/>
+<Unit id="KorhalPalaceTurret3"/>
+<Unit id="Diamondback3"/>
+<Unit id="KorhalPalaceTurret2"/>
 <Unit id="SupplyDepot2"/>
 </Preload>

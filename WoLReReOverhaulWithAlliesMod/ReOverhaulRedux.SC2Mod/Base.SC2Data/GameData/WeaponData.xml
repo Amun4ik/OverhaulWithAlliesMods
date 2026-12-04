@@ -548,6 +548,26 @@
         <Options index="Hidden" value="0"/>
         <Options index="LinkedCooldown" value="0"/>
     </CWeaponLegacy>
+    <CWeaponLegacy id="StoneZealot2">
+        <EditorCategories value="Race:Protoss"/>
+        <Icon value="Assets\Textures\btn-upgrade-protoss-groundweaponslevel0.dds"/>
+        <DisplayEffect value="EyeBeamsGroundLineDamage"/>
+        <DisplayAttackCount value="2"/>
+        <TargetFilters value="Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="4"/>
+        <Period value="1.2"/>
+        <DamagePoint value="0.2666"/>
+        <Effect value="EyeBeamsGroundSet"/>
+    </CWeaponLegacy>
+    <CWeaponLegacy id="StoneZealotEyeBlast2">
+        <EditorCategories value="Race:Protoss"/>
+        <Icon value="Assets\Textures\btn-upgrade-protoss-groundweaponslevel0.dds"/>
+        <DisplayEffect value="EyeBeamsAirDamage"/>
+        <TargetFilters value="Air,Visible;Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <Range value="7"/>
+        <Period value="1.25"/>
+        <Effect value="EyeBeamsAirPersistent"/>
+    </CWeaponLegacy>
     <CWeaponLegacy id="SupplicantWeapon">
         <EditorCategories value="Race:Protoss"/>
         <Icon value="Assets\Textures\btn-upgrade-protoss-groundweaponslevel0.dds"/>

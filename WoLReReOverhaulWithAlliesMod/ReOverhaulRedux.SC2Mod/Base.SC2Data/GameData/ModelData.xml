@@ -1211,6 +1211,17 @@
         <Image value="Assets\Textures\domgruntportrait_static.dds"/>
         <Lighting value="SeparatistPortrait"/>
     </CModel>
+    <CModel id="SiegeTank5" parent="SiegeTankBase">
+        <Model value="Assets\Terran\Terran_MammothTank_V3.m3"/>
+    </CModel>
+    <CModel id="SiegeTankDeath4" parent="SiegeTankDeathBase">
+        <Model value="Assets\Units\Terran\SiegeTankDeathEx1\SiegeTankDeathEx1.m3"/>
+    </CModel>
+    <CModel id="SiegeTankPortrait4" parent="SiegeTankPortraitBase">
+        <Model value="Assets\Portraits\Terran\SiegeTankPortrait\SiegeTankPortrait.m3"/>
+        <Image value="Assets\Textures\SiegeTankPortrait_Static.dds"/>
+        <Lighting value="SiegeTankPortrait"/>
+    </CModel>
     <CModel id="SkyTankMissileBarrageMissileImpact">
         <Model value="Assets\COOP\Mengsk\Effects\Artillery_Mengsk_COOP_Impact\Artillery_Mengsk_COOP_Impact.m3"/>
         <ScaleMax value="2.500000,2.500000,2.500000"/>
@@ -1250,6 +1261,23 @@
         <ScaleMin value="0.700000,0.700000,0.700000"/>
         <SelectionRadius value="0.714000"/>
         <ShadowRadius value="0.714000"/>
+    </CModel>
+    <CModel id="StaticPortrait2" parent="Portrait">
+        <Model value="Assets\Portraits\Terran\MengskHologramPortrait\MengskHologramPortrait.m3"/>
+        <Flags index="Download" value="1"/>
+        <Image value="Assets\Textures\mengskhologramportrait_static.dds"/>
+    </CModel>
+    <CModel id="StoneZealot2" parent="Unit" Race="Protoss">
+        <Model value="Assets\Terran\Mengsk_Statue.m3"/>
+        <Flags index="AutoUnload" value="1"/>
+        <Occlusion value="Show"/>
+        <Radius value="1.500000"/>
+        <SelectionRadius value="1.500000"/>
+        <ShadowRadius value="1.500000"/>
+    </CModel>
+    <CModel id="StoneZealotDeath2" parent="UnitDeath" Race="Protoss">
+        <Model value="Assets\COOP\Mengsk\Effects\Ghost_Mengsk_COOP_MiniNuke_Impact\Ghost_Mengsk_COOP_MiniNuke_Impact.m3"/>
+        <Occlusion value="Show"/>
     </CModel>
     <CModel id="Supplicant" parent="Unit" Race="Protoss">
         <Occlusion value="Show"/>
