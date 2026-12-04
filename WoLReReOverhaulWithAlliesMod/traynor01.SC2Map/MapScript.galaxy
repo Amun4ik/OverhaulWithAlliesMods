@@ -7,10 +7,13 @@
 //==================================================================================================
 include "TriggerLibs/NativeLib"
 include "TriggerLibs/LibertyLib"
+include "TriggerLibs/SwarmLib"
 include "LibCamp"
 include "LibWoLC"
 include "LibWCMI"
 include "LibWCUI"
+include "Lib0D99C9FF"
+include "Lib7D432011"
 
 //--------------------------------------------------------------------------------------------------
 // Library Initialization
@@ -18,15 +21,23 @@ include "LibWCUI"
 void InitLibs () {
     libNtve_InitLib();
     libLbty_InitLib();
+    libHots_InitLib();
     libCamp_InitLib();
     libWoLC_InitLib();
     libWCMI_InitLib();
     libWCUI_InitLib();
+    lib0D99C9FF_InitLib();
+    lib7D432011_InitLib();
 }
 
 //--------------------------------------------------------------------------------------------------
 // Global Variables
 //--------------------------------------------------------------------------------------------------
+int gv_p6_Tychus_AI;
+bool gv_tychusForceAttack;
+unit gv_attackWaypoint;
+int gv_attackwaypointminimapping;
+int gv_attackWaypointIcon;
 int gv_p1_USER;
 int gv_p2_DOMINION_RED;
 int gv_p3_RIKSVILLE_YELLOW;
@@ -116,6 +127,9 @@ unitgroup gv_victoryHiddenUnitGroup;
 void InitGlobals () {
     int init_i;
 
+    gv_p6_Tychus_AI = 6;
+    gv_attackwaypointminimapping = c_invalidPingId;
+    gv_attackWaypointIcon = c_textTagNone;
     gv_p1_USER = 1;
     gv_p2_DOMINION_RED = 2;
     gv_p3_RIKSVILLE_YELLOW = 3;
@@ -159,6 +173,11 @@ void gf_OrderUnitToMoveThenTurnToTargetPointsFacing (unit lp_u, point lp_targetP
 // Trigger Variables
 //--------------------------------------------------------------------------------------------------
 trigger gt_UntitledTrigger001;
+trigger gt_TychusInit;
+trigger gt_TychusAIAttacks;
+trigger gt_TychusForceAttack;
+trigger gt_TychusAttackManager;
+trigger gt_TychusAttackWaypoint;
 trigger gt_Initialization;
 trigger gt_Init01Technology;
 trigger gt_Init02Players;
@@ -340,6 +359,217 @@ bool gt_UntitledTrigger001_Func (bool testConds, bool runActions) {
 void gt_UntitledTrigger001_Init () {
     gt_UntitledTrigger001 = TriggerCreate("gt_UntitledTrigger001_Func");
     TriggerAddEventMapInit(gt_UntitledTrigger001);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Tychus Init
+//--------------------------------------------------------------------------------------------------
+bool gt_TychusInit_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    TechTreeUpgradeAddLevel(lib7D432011_gv_tychusAlly, "TychusBoys", 1);
+    lib7D432011_gf_StartTychusAI(true, 600, 300, PointFromId(1294500887));
+    lib0D99C9FF_gf_EnableAdvancedAIForPlayer(lib7D432011_gv_tychusAlly);
+    lib0D99C9FF_gf_AIDefaultTechLimits(lib7D432011_gv_tychusAlly);
+    AIToggleBulliesInRegion(lib7D432011_gv_tychusAlly, RegionFromId(10), true);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_TychusInit_Init () {
+    gt_TychusInit = TriggerCreate("gt_TychusInit_Func");
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Tychus AI Attacks
+//--------------------------------------------------------------------------------------------------
+bool gt_TychusAIAttacks_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    unitgroup auto0F815AC4_g;
+    int auto0F815AC4_u;
+    unit auto0F815AC4_var;
+    int autoF3FE9F40_val;
+
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    auto0F815AC4_g = UnitGroup("AlliedAIOrderPanel", lib7D432011_gv_player, RegionEntireMap(), UnitFilter(0, 0, (1 << c_targetFilterMissile), (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0);
+    auto0F815AC4_u = UnitGroupCount(auto0F815AC4_g, c_unitCountAll);
+    for (;; auto0F815AC4_u -= 1) {
+        auto0F815AC4_var = UnitGroupUnitFromEnd(auto0F815AC4_g, auto0F815AC4_u);
+        if (auto0F815AC4_var == null) { break; }
+        UnitIssueOrder(auto0F815AC4_var, Order(AbilityCommand("AllyNormalMode", 0)), c_orderQueueReplace);
+        UnitIssueOrder(auto0F815AC4_var, OrderTargetingPoint(AbilityCommand("AlliedAIOrderAttack", 0), PointFromId(1098513473)), c_orderQueueReplace);
+    }
+    while (true) {
+        autoF3FE9F40_val = lib7D432011_gv_tychusMode;
+        if (autoF3FE9F40_val == 0) {
+            AIAttackWaveSetTargetPlayer(lib7D432011_gv_tychusAlly, PlayerGroupAlliance(c_playerGroupEnemy, lib7D432011_gv_tychusAlly));
+            AIAttackWaveAddUnits3(8, 8, 8, "Marine");
+            AIAttackWaveSetTargetPoint(lib7D432011_gv_tychusAlly, PointFromId(1098513473));
+            AIAttackWaveSend(lib7D432011_gv_tychusAlly, libHots_gf_DifficultyValueInt2(120, 120, 120), true);
+        }
+        else if (autoF3FE9F40_val == 1) {
+            AIAttackWaveSetTargetPlayer(lib7D432011_gv_tychusAlly, PlayerGroupAlliance(c_playerGroupEnemy, lib7D432011_gv_tychusAlly));
+            AIAttackWaveAddUnits3(8, 8, 8, "Marine");
+            AIAttackWaveSetTargetPoint(lib7D432011_gv_tychusAlly, PointFromId(1098513473));
+            AIAttackWaveSend(lib7D432011_gv_tychusAlly, libHots_gf_DifficultyValueInt2(120, 120, 120), true);
+        }
+        else if (autoF3FE9F40_val == 2) {
+            Wait(60.0, c_timeAI);
+        }
+        else {
+            AIAttackWaveSetTargetPlayer(lib7D432011_gv_tychusAlly, PlayerGroupAlliance(c_playerGroupEnemy, lib7D432011_gv_tychusAlly));
+            AIAttackWaveAddUnits3(8, 8, 8, "Marine");
+            AIAttackWaveSetTargetPoint(lib7D432011_gv_tychusAlly, PointFromId(1098513473));
+            AIAttackWaveSend(lib7D432011_gv_tychusAlly, libHots_gf_DifficultyValueInt2(80, 80, 80), true);
+        }
+    }
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_TychusAIAttacks_Init () {
+    gt_TychusAIAttacks = TriggerCreate("gt_TychusAIAttacks_Func");
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Tychus Force Attack
+//--------------------------------------------------------------------------------------------------
+bool gt_TychusForceAttack_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    unitgroup autoE3EE5A6A_g;
+    int autoE3EE5A6A_u;
+    unit autoE3EE5A6A_var;
+
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    gv_tychusForceAttack = true;
+    autoE3EE5A6A_g = UnitGroup(null, lib7D432011_gv_tychusAlly, RegionEntireMap(), UnitFilter(0, 0, (1 << c_targetFilterStructure) | (1 << c_targetFilterWorker) | (1 << c_targetFilterMissile), (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0);
+    autoE3EE5A6A_u = UnitGroupCount(autoE3EE5A6A_g, c_unitCountAll);
+    for (;; autoE3EE5A6A_u -= 1) {
+        autoE3EE5A6A_var = UnitGroupUnitFromEnd(autoE3EE5A6A_g, autoE3EE5A6A_u);
+        if (autoE3EE5A6A_var == null) { break; }
+        if (true) {
+            AIAttackWaveUseUnit(lib7D432011_gv_tychusAlly, autoE3EE5A6A_var);
+        }
+
+    }
+    AIAttackWaveSetTargetPoint(lib7D432011_gv_tychusAlly, PointFromId(1098513473));
+    AIAttackWaveSend(lib7D432011_gv_tychusAlly, 10, true);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_TychusForceAttack_Init () {
+    gt_TychusForceAttack = TriggerCreate("gt_TychusForceAttack_Func");
+    TriggerAddEventUnitAbility(gt_TychusForceAttack, null, AbilityCommand("AlliedAIOrderForceAttack", 0), c_unitAbilStageExecute, false);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Tychus Attack Manager
+//--------------------------------------------------------------------------------------------------
+bool gt_TychusAttackManager_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    int autoD05EDBF5_val;
+
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    if ((gv_tychusForceAttack == true)) {
+        lib7D432011_gf_AttackArrowPing(PointFromId(1294500887), PointFromId(1098513473));
+        gv_tychusForceAttack = false;
+    }
+    else {
+        autoD05EDBF5_val = lib7D432011_gv_tychusMode;
+        if (autoD05EDBF5_val == 0) {
+            if ((AIWaveEval(EventPlayerWave()) < 800)) {
+                AIAttackWaveCancel(EventPlayerWave());
+            }
+            else {
+                lib7D432011_gf_AttackArrowPing(PointFromId(1294500887), PointFromId(1098513473));
+            }
+        }
+        else if (autoD05EDBF5_val == 1) {
+            if ((AIWaveEval(EventPlayerWave()) < 400)) {
+                AIAttackWaveCancel(EventPlayerWave());
+            }
+            else {
+                lib7D432011_gf_AttackArrowPing(PointFromId(1294500887), PointFromId(1098513473));
+            }
+        }
+        else if (autoD05EDBF5_val == 2) {
+            AIAttackWaveCancel(EventPlayerWave());
+        }
+        else {
+            if ((AIWaveEval(EventPlayerWave()) < 800)) {
+                AIAttackWaveCancel(EventPlayerWave());
+            }
+            else {
+                lib7D432011_gf_AttackArrowPing(PointFromId(1294500887), PointFromId(1098513473));
+            }
+        }
+    }
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_TychusAttackManager_Init () {
+    gt_TychusAttackManager = TriggerCreate("gt_TychusAttackManager_Func");
+    TriggerAddEventPlayerAIWave(gt_TychusAttackManager, 6);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Tychus Attack Waypoint
+//--------------------------------------------------------------------------------------------------
+bool gt_TychusAttackWaypoint_Func (bool testConds, bool runActions) {
+    // Variable Declarations
+    wave lv_attackWave;
+
+    // Automatic Variable Declarations
+    // Variable Initialization
+
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    PointSet(PointFromId(1098513473), EventUnitTargetPoint());
+    UnitKill(gv_attackWaypoint);
+    PingDestroy(gv_attackwaypointminimapping);
+    TextTagDestroy(gv_attackWaypointIcon);
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "TutorialAttackBeacon", c_unitCreateIgnorePlacement, lib7D432011_gv_tychusAlly, PointFromId(1098513473));
+    gv_attackWaypoint = UnitLastCreated();
+    libNtve_gf_CreatePingFacingAngle(PlayerGroupAll(), "BeaconArmyPing", PointFromId(1098513473), ColorWithAlpha(0.00, 0.00, 0.00, 0.00), 0.0, 270.0);
+    PingSetScale(PingLastCreated(), 0.5);
+    PingSetColor(PingLastCreated(), libNtve_gf_ConvertPlayerColorToColor(PlayerGetColorIndex(lib7D432011_gv_tychusAlly, false)));
+    gv_attackwaypointminimapping = PingLastCreated();
+    TextTagCreate(StringExternal("Param/Value/1B3EFD48"), 24, PointFromId(1098513473), 1.0, true, false, PlayerGroupAll());
+    gv_attackWaypointIcon = TextTagLastCreated();
+    lv_attackWave = lib0D99C9FF_gf_FindAttackWaveinArea(lib7D432011_gv_tychusAlly, RegionPlayableMap());
+    if (((AIWaveState(lv_attackWave) == c_waveStateAttack) || (AIWaveState(lv_attackWave) == c_waveStateSuicide)) && (UnitCountAlliance(4, c_unitAllianceEnemy, RegionCircle(PointFromId(1098513473), 10.0), UnitFilter(0, 0, (1 << c_targetFilterMissile), (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0) > 0)) {
+        AIAttackWaveSetTargetPoint(lib7D432011_gv_tychusAlly, PointFromId(1098513473));
+        lib0D99C9FF_gf_ReSendAttackWave(lv_attackWave, lib7D432011_gv_tychusAlly);
+    }
+
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_TychusAttackWaypoint_Init () {
+    gt_TychusAttackWaypoint = TriggerCreate("gt_TychusAttackWaypoint_Func");
+    TriggerAddEventUnitAbility(gt_TychusAttackWaypoint, null, AbilityCommand("AlliedAIOrderAttack", 0), c_unitAbilStageComplete, false);
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -6001,6 +6231,11 @@ void gt_VictoryRandomCheer_Init () {
 //--------------------------------------------------------------------------------------------------
 void InitTriggers () {
     gt_UntitledTrigger001_Init();
+    gt_TychusInit_Init();
+    gt_TychusAIAttacks_Init();
+    gt_TychusForceAttack_Init();
+    gt_TychusAttackManager_Init();
+    gt_TychusAttackWaypoint_Init();
     gt_Initialization_Init();
     gt_Init01Technology_Init();
     gt_Init02Players_Init();

@@ -134,6 +134,7 @@
 <Behavior id="CivilianEnableWeapon"/>
 <Behavior id="Run"/>
 <Model id="PingObjective"/>
+<Model id="BeaconArmyPing"/>
 <Model id="MarineAttackLaunch"/>
 <Model id="TalkIcon"/>
 <Model id="BriefingUnitSelectLargeRed"/>
@@ -251,6 +252,7 @@
 <Unit id="InfestedDominionHousing2"/>
 <Unit id="InfestedDominionHousing3"/>
 <Unit id="HERC"/>
+<Unit id="TutorialAttackBeacon"/>
 <Unit id="RailGunTurret"/>
 <Unit id="Separatist"/>
 <Unit id="TychusCommando2"/>

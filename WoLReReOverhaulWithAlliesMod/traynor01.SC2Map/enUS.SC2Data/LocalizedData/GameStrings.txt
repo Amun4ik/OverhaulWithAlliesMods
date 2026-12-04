@@ -30,6 +30,7 @@ Param/Value/0F54A3ED=
 Param/Value/1022CCF4=
 Param/Value/109B7653=Dominion Propaganda: Emperor Mengsk Monument
 Param/Value/10C374F1=
+Param/Value/1B3EFD48=<img path="Assets\Textures\btn-commander-tychus.dds" height="32" width="32"/>
 Param/Value/21A5288A= /
 Param/Value/21D320AE=Raynor
 Param/Value/24A1B636=

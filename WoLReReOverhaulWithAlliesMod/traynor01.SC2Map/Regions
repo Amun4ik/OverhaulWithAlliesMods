@@ -815,4 +815,11 @@
             <radius value="3.1125"/>
         </shape>
     </region>
+    <region id="10">
+        <name value="Tychus Base"/>
+        <shape type="circle">
+            <center value="70.75,25"/>
+            <radius value="18.9157"/>
+        </shape>
+    </region>
 </Regions>
