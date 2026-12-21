@@ -206,6 +206,7 @@
 <Unit id="Barracks"/>
 <Unit id="EngineeringBay"/>
 <Unit id="MissileTurret"/>
+<Unit id="Bunker"/>
 <Unit id="Factory"/>
 <Unit id="AutoTurret"/>
 <Unit id="SiegeTankSieged"/>
@@ -228,6 +229,7 @@
 <Unit id="SentryGun"/>
 <Unit id="WarPig"/>
 <Unit id="DevilDog"/>
+<Unit id="Vulture"/>
 <Unit id="Firebat"/>
 <Unit id="CargoTruckUnitFlatbed"/>
 <Unit id="CargoTruckUnitTrailer"/>
@@ -240,6 +242,7 @@
 <Unit id="Civilian" Variations="0,1,2,3"/>
 <Unit id="CivilianFemale" Variations="1,2"/>
 <Unit id="ColonistHut" Variations="1,2,3,7"/>
+<Unit id="PalletMinerals"/>
 <Unit id="CruiserBike"/>
 <Unit id="DumpTruck"/>
 <Unit id="LogisticsHeadquarters"/>

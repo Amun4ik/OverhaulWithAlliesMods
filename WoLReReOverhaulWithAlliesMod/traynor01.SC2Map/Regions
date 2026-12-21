@@ -48,7 +48,7 @@
         <name value="Billboard02 Trigger"/>
         <color value="255,0,0,0"/>
         <shape type="circle">
-            <center value="103.8105,141.3364"/>
+            <center value="102.0002,95.5002"/>
             <radius value="10.5"/>
         </shape>
     </region>
@@ -202,7 +202,7 @@
         <name value="RiksvilleTownSquareReveal"/>
         <color value="255,0,0,0"/>
         <shape type="circle">
-            <center value="106.1022,141.2912"/>
+            <center value="202.5002,152.0002"/>
             <radius value="13.5"/>
         </shape>
     </region>
@@ -217,7 +217,7 @@
         <name value="Intro02March"/>
         <color value="255,0,0,0"/>
         <shape type="circle">
-            <center value="135.3706,151.9101"/>
+            <center value="214.0002,170.0002"/>
             <radius value="5.5"/>
         </shape>
     </region>
@@ -235,7 +235,7 @@
         <name value="Ghost Town Reveal"/>
         <color value="255,0,0,0"/>
         <shape type="circle">
-            <center value="166.5002,151.5002"/>
+            <center value="164.0002,149.0002"/>
             <radius value="11"/>
         </shape>
     </region>
@@ -327,7 +327,7 @@
         <name value="Dominion Compound Reveal"/>
         <color value="255,0,0,0"/>
         <shape type="circle">
-            <center value="123.18,195.2121"/>
+            <center value="122.5002,194.5002"/>
             <radius value="21"/>
         </shape>
     </region>
@@ -563,7 +563,7 @@
     <region id="2">
         <name value="Leaving Ghost Town"/>
         <shape type="circle">
-            <center value="133.5432,151.2644"/>
+            <center value="212.0002,169.5002"/>
             <radius value="5.6633"/>
         </shape>
     </region>
@@ -613,7 +613,7 @@
         <name value="Southie Marine Aggro"/>
         <color value="255,255,128,0"/>
         <shape type="rect">
-            <quad value="113.0004,124.0134,119.0004,130.0131"/>
+            <quad value="220.0004,157.0007,226.0004,163.0004"/>
         </shape>
     </region>
     <region id="20">
@@ -713,28 +713,28 @@
     <region id="43">
         <name value="Ghost Town Carcass 1"/>
         <shape type="circle">
-            <center value="134.553,155.46"/>
+            <center value="213.0021,173.5024"/>
             <radius value="0.9611"/>
         </shape>
     </region>
     <region id="44">
         <name value="Ghost Town Carcass 2"/>
         <shape type="circle">
-            <center value="132.5903,153.5983"/>
+            <center value="211.0056,172.0053"/>
             <radius value="0.9611"/>
         </shape>
     </region>
     <region id="45">
         <name value="Ghost Town Carcass 3"/>
         <shape type="circle">
-            <center value="130.9794,151.4396"/>
+            <center value="209.5051,169.5075"/>
             <radius value="0.9611"/>
         </shape>
     </region>
     <region id="46">
         <name value="Ghost Town Carcass 4"/>
         <shape type="circle">
-            <center value="130.4218,153.3847"/>
+            <center value="155.0068,151.5034"/>
             <radius value="0.9611"/>
         </shape>
     </region>
@@ -817,9 +817,218 @@
     </region>
     <region id="10">
         <name value="Tychus Base"/>
+        <color value="255,0,255,255"/>
         <shape type="circle">
-            <center value="70.75,25"/>
+            <center value="52.5,31"/>
+            <radius value="6.5"/>
+        </shape>
+        <shape type="circle">
+            <center value="71.0002,26.5"/>
             <radius value="18.9157"/>
+        </shape>
+    </region>
+    <region id="55">
+        <name value="Tychus Outpost 1"/>
+        <color value="255,0,255,255"/>
+        <shape type="circle">
+            <center value="115,29"/>
+            <radius value="6.5"/>
+        </shape>
+        <shape type="circle">
+            <center value="121,29.5"/>
+            <radius value="6.5463"/>
+        </shape>
+    </region>
+    <region id="56">
+        <name value="Tychus Outpost 2"/>
+        <color value="255,0,255,255"/>
+        <shape type="circle">
+            <center value="162.5,90.5"/>
+            <radius value="13.7565"/>
+        </shape>
+        <shape type="circle">
+            <center value="162.4787,82.2482"/>
+            <radius value="6.5463"/>
+        </shape>
+    </region>
+    <region id="58">
+        <name value="Tychus Outpost 3"/>
+        <color value="255,0,255,255"/>
+        <shape type="circle">
+            <center value="101,95"/>
+            <radius value="12.816"/>
+        </shape>
+        <shape type="circle">
+            <center value="117,103"/>
+            <radius value="8.3215"/>
+        </shape>
+    </region>
+    <region id="62">
+        <name value="Tychus Outpost 4"/>
+        <color value="255,0,255,255"/>
+        <shape type="circle">
+            <center value="55,77"/>
+            <radius value="6.5"/>
+        </shape>
+        <shape type="circle">
+            <center value="55.5,82.5"/>
+            <radius value="6.5463"/>
+        </shape>
+    </region>
+    <region id="63">
+        <name value="Tychus Outpost 5"/>
+        <color value="255,0,255,255"/>
+        <shape type="circle">
+            <center value="74.4787,110.2482"/>
+            <radius value="6.5"/>
+        </shape>
+        <shape type="circle">
+            <center value="80.4787,110.7482"/>
+            <radius value="6.5463"/>
+        </shape>
+    </region>
+    <region id="65">
+        <name value="Samuel&apos;s Base"/>
+        <color value="255,255,128,0"/>
+        <shape type="circle">
+            <center value="188.5002,60.5"/>
+            <radius value="17.799"/>
+        </shape>
+    </region>
+    <region id="66">
+        <name value="Samuel&apos;s Outpost 1"/>
+        <color value="255,255,128,0"/>
+        <shape type="circle">
+            <center value="161.0002,56.5002"/>
+            <radius value="9.9997"/>
+        </shape>
+    </region>
+    <region id="67">
+        <name value="Samuel&apos;s Outpost 2"/>
+        <color value="255,255,128,0"/>
+        <shape type="circle">
+            <center value="165.0002,147.5002"/>
+            <radius value="16.9187"/>
+        </shape>
+    </region>
+    <region id="68">
+        <name value="Backwater Militia Base"/>
+        <color value="255,255,255,255"/>
+        <shape type="circle">
+            <center value="81.5,156.5"/>
+            <radius value="19.0063"/>
+        </shape>
+    </region>
+    <region id="69">
+        <name value="Garrison 01"/>
+        <color value="255,128,0,64"/>
+        <shape type="circle">
+            <center value="38,121.5"/>
+            <radius value="6"/>
+        </shape>
+        <shape type="circle">
+            <center value="24.5,129.5"/>
+            <radius value="10.4401"/>
+        </shape>
+        <shape type="circle">
+            <center value="26,145"/>
+            <radius value="8.0622"/>
+        </shape>
+        <shape type="circle">
+            <center value="37,147"/>
+            <radius value="6.0415"/>
+        </shape>
+        <shape type="circle">
+            <center value="43.5,109.5"/>
+            <radius value="9.394"/>
+        </shape>
+        <shape type="circle">
+            <center value="35,133.5"/>
+            <radius value="8.2004"/>
+        </shape>
+        <shape type="circle">
+            <center value="44.5,141"/>
+            <radius value="5.7006"/>
+        </shape>
+    </region>
+    <region id="70">
+        <name value="Garrison 02"/>
+        <color value="255,128,0,64"/>
+        <shape type="circle">
+            <center value="203,108.5"/>
+            <radius value="6"/>
+        </shape>
+        <shape type="circle">
+            <center value="188.1271,111.457"/>
+            <radius value="10.4401"/>
+        </shape>
+        <shape type="circle">
+            <center value="186.5,120"/>
+            <radius value="8.0622"/>
+        </shape>
+        <shape type="circle">
+            <center value="198.5,122.5"/>
+            <radius value="6.0415"/>
+        </shape>
+        <shape type="circle">
+            <center value="191.5,106"/>
+            <radius value="9.394"/>
+        </shape>
+        <shape type="circle">
+            <center value="198.6271,115.457"/>
+            <radius value="8.2004"/>
+        </shape>
+        <shape type="circle">
+            <center value="199,105.5"/>
+            <radius value="5.7006"/>
+        </shape>
+    </region>
+    <region id="71">
+        <name value="Garrison 03"/>
+        <color value="255,128,0,64"/>
+        <shape type="circle">
+            <center value="116,160.5"/>
+            <radius value="6"/>
+        </shape>
+        <shape type="circle">
+            <center value="111,163"/>
+            <radius value="10.4401"/>
+        </shape>
+        <shape type="circle">
+            <center value="114.5,165"/>
+            <radius value="8.0622"/>
+        </shape>
+        <shape type="circle">
+            <center value="115,170.5"/>
+            <radius value="6.0415"/>
+        </shape>
+        <shape type="circle">
+            <center value="113,160"/>
+            <radius value="9.394"/>
+        </shape>
+        <shape type="circle">
+            <center value="118.5,164.5"/>
+            <radius value="8.2004"/>
+        </shape>
+        <shape type="circle">
+            <center value="115,155"/>
+            <radius value="5.7006"/>
+        </shape>
+    </region>
+    <region id="72">
+        <name value="Raven&apos;s Outpost"/>
+        <color value="255,0,128,0"/>
+        <shape type="circle">
+            <center value="129.75,144.75"/>
+            <radius value="11.1633"/>
+        </shape>
+    </region>
+    <region id="73">
+        <name value="Raven&apos;s Retreat"/>
+        <color value="255,0,128,0"/>
+        <shape type="circle">
+            <center value="10,106.5"/>
+            <radius value="2.121"/>
         </shape>
     </region>
 </Regions>
