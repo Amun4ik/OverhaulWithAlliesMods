@@ -178,6 +178,7 @@ trigger gt_TychusAIAttacks;
 trigger gt_TychusForceAttack;
 trigger gt_TychusAttackManager;
 trigger gt_TychusAttackWaypoint;
+trigger gt_InitialSamuelsrecon;
 trigger gt_Initialization;
 trigger gt_Init01Technology;
 trigger gt_Init02Players;
@@ -570,6 +571,51 @@ bool gt_TychusAttackWaypoint_Func (bool testConds, bool runActions) {
 void gt_TychusAttackWaypoint_Init () {
     gt_TychusAttackWaypoint = TriggerCreate("gt_TychusAttackWaypoint_Func");
     TriggerAddEventUnitAbility(gt_TychusAttackWaypoint, null, AbilityCommand("AlliedAIOrderAttack", 0), c_unitAbilStageComplete, false);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Initial Samuel's recon
+//--------------------------------------------------------------------------------------------------
+bool gt_InitialSamuelsrecon_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    MinimapPing(PlayerGroupAll(), UnitGetPosition(UnitFromId(1205749022)), 3.0, Color(100.00, 50.20, 25.10));
+    Wait(4.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(1307599691)), c_orderQueueReplace);
+    Wait(4.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(804868757)), c_orderQueueReplace);
+    Wait(4.0, c_timeAI);
+    VisRevealArea(1, RegionFromId(69), 4.0, false);
+    Wait(4.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(1307599691)), c_orderQueueReplace);
+    Wait(4.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(1089838576)), c_orderQueueReplace);
+    Wait(6.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(850498477)), c_orderQueueReplace);
+    Wait(4.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(391068984)), c_orderQueueReplace);
+    Wait(4.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(1680508024)), c_orderQueueReplace);
+    Wait(10.0, c_timeAI);
+    VisRevealArea(1, RegionFromId(71), 4.0, false);
+    Wait(6.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(1514416778)), c_orderQueueReplace);
+    Wait(2.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(1112164649)), c_orderQueueReplace);
+    Wait(2.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(444610295)), c_orderQueueReplace);
+    Wait(2.0, c_timeAI);
+    UnitIssueOrder(UnitFromId(1205749022), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(1927580950)), c_orderQueueReplace);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_InitialSamuelsrecon_Init () {
+    gt_InitialSamuelsrecon = TriggerCreate("gt_InitialSamuelsrecon_Func");
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -6236,6 +6282,7 @@ void InitTriggers () {
     gt_TychusForceAttack_Init();
     gt_TychusAttackManager_Init();
     gt_TychusAttackWaypoint_Init();
+    gt_InitialSamuelsrecon_Init();
     gt_Initialization_Init();
     gt_Init01Technology_Init();
     gt_Init02Players_Init();

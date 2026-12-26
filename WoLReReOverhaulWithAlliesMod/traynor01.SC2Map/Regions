@@ -1031,4 +1031,16 @@
             <radius value="2.121"/>
         </shape>
     </region>
+    <region id="74">
+        <name value="Tychus Base Copy"/>
+        <color value="255,0,255,255"/>
+        <shape type="circle">
+            <center value="29.4533,186.525"/>
+            <radius value="6.5"/>
+        </shape>
+        <shape type="circle">
+            <center value="47.9536,182.025"/>
+            <radius value="18.9157"/>
+        </shape>
+    </region>
 </Regions>

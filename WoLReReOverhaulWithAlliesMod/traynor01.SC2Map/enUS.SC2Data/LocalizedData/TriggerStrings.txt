@@ -19,6 +19,7 @@ Category/Name/72195F42=Tychus AI
 Category/Name/755B6832=Debug
 Category/Name/8247D7A5======== MAIN =======
 Category/Name/83A57476=Intro Cinematic
+Category/Name/8BF327AC=Map Triggers
 Category/Name/98C1E798======== OBJECTIVES ========
 Category/Name/A086F81A=Stats and Achievements
 Category/Name/ABB3C380=Victory/Defeat
@@ -154,6 +155,7 @@ Trigger/Name/D846AFF2=Dominion Compound Move
 Trigger/Name/E0B7B06B=Stat - Holoboards Destroyed
 Trigger/Name/E337EEE3=Stat - Dominion Marines Killed
 Trigger/Name/E360CF16=Unit Movement Check
+Trigger/Name/E3B7624B=Initial Samuel's recon
 Trigger/Name/E4286687=Dominion Compound View Q
 Trigger/Name/E6774ED5=Holoboard Stop Sounds
 Trigger/Name/EA9B90AD=Tychus Force Attack

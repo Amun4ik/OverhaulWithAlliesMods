@@ -57,7 +57,7 @@
 <Actor id="MarSaraSkeletonLarge" Variations="0,1"/>
 <Actor id="MarSaraSkeletonSmall" Variations="0,1"/>
 <Actor id="MarSaraTree" Variations="0,1,2,3,4,5"/>
-<Actor id="MarSaraTreeDead" Variations="0,1,2,3,4,5"/>
+<Actor id="MarSaraTreeDead" Variations="0,1,2,4,5"/>
 <Actor id="MarSaraTunnel"/>
 <Actor id="MineralCart" Variations="0,1,2"/>
 <Actor id="NewFolsomSandbags" Variations="0,1,2,3,4,5,6,7"/>
@@ -118,7 +118,7 @@
 <Actor id="TalkIcon"/>
 <Actor id="ColonistSandbagsCarried" Variations="0,2"/>
 <Actor id="BillboardPropaganda" Variations="1,3,5,7"/>
-<Actor id="ColonistCorpse" Variations="0,2"/>
+<Actor id="ColonistCorpse" Variations="0"/>
 <Actor id="KorhalPodium"/>
 <Actor id="MengskStatueAloneCreep"/>
 <Actor id="SignPropaganda" Variations="1"/>
